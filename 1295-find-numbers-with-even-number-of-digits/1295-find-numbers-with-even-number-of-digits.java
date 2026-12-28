@@ -1,24 +1,17 @@
 class Solution {
     public int findNumbers(int[] nums) {
-        int dig=0,eve_dig=0;
-
-        for(int n:nums){
-            if(n==0){
-                return 1;
-            }
+        int i=0,count=0;
+        while(i<nums.length){
+            int n=nums[i],dig=0;
             while(n>0){
                 n=n/10;
                 dig++;
             }
             if(dig%2==0){
-                eve_dig++;
-            } else{
-                dig=0;
+                count++;
             }
+            i++;
         }
-
-        return eve_dig;
-
-
+        return count;
     }
 }
