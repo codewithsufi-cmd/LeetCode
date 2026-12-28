@@ -3,9 +3,7 @@ class Solution {
         int i=0,count=0;
         while(i<nums.length){
             int n=nums[i];
-            int dig=(int)(Math.log10(n)+1);
-            
-            if(dig%2==0){
+            if((n>=10 && n<=99) || (n>=1000 && n<=9999) || (n>=100000 && n<=999999)){
                 count++;
             }
             i++;
