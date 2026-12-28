@@ -9,43 +9,36 @@
  * }
  */
 class Solution {
-    public ListNode rev(ListNode curr){
-        ListNode temp=curr,
-                prev=null;
-
-        while(curr!=null){
-            curr=curr.next;
-            temp.next=prev;
-            prev=temp;
-            temp=curr;
-        }
-        return prev;
-    }
     public int pairSum(ListNode head) {
-        ListNode slow=head,
-                fast=head;
+        ListNode slow = head,
+            fast=head.next;
 
-        if(slow.next.next==null){
-            return slow.val+slow.next.val;
-        }
-
-        while(fast!=null && fast.next!=null){
+        while(fast.next!=null){
             slow=slow.next;
             fast=fast.next.next;
         }
 
-        ListNode ptr2=rev(slow),
-                ptr1=head;
+        ListNode prev=null,
+                curr=slow.next;
 
-        int maximum=Integer.MIN_VALUE;
+        while(curr!=null){
+            ListNode temp=curr;
+            curr=curr.next;
+            temp.next=prev;
+            prev=temp;
+        }
 
+        ListNode ptr1=head,
+                ptr2=prev;
+        
+        int max_sum=Integer.MIN_VALUE;
         while(ptr1!=null && ptr2!=null){
-            int sum = ptr1.val+ptr2.val;
-            maximum=Integer.max(maximum,sum);
+            int sum=ptr1.val+ptr2.val;
+            max_sum=Math.max(max_sum,sum);
             ptr1=ptr1.next;
             ptr2=ptr2.next;
         }
 
-        return maximum;
+        return max_sum;
     }
 }
