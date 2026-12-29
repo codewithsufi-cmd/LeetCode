@@ -15,6 +15,7 @@
 | [0283-move-zeroes](https://github.com/codewithsufi-cmd/LeetCode/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/codewithsufi-cmd/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0485-max-consecutive-ones](https://github.com/codewithsufi-cmd/LeetCode/tree/master/0485-max-consecutive-ones) |
+| [0724-find-pivot-index](https://github.com/codewithsufi-cmd/LeetCode/tree/master/0724-find-pivot-index) |
 | [0877-stone-game](https://github.com/codewithsufi-cmd/LeetCode/tree/master/0877-stone-game) |
 | [0977-squares-of-a-sorted-array](https://github.com/codewithsufi-cmd/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/codewithsufi-cmd/LeetCode/tree/master/1089-duplicate-zeros) |
@@ -162,4 +163,8 @@
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/codewithsufi-cmd/LeetCode/tree/master/1672-richest-customer-wealth) |
+## Prefix Sum
+|  |
+| ------- |
+| [0724-find-pivot-index](https://github.com/codewithsufi-cmd/LeetCode/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->
