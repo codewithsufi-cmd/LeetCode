@@ -82,6 +82,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/codewithsufi-cmd/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0206-reverse-linked-list](https://github.com/codewithsufi-cmd/LeetCode/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/codewithsufi-cmd/LeetCode/tree/master/0234-palindrome-linked-list) |
+| [0707-design-linked-list](https://github.com/codewithsufi-cmd/LeetCode/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/codewithsufi-cmd/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/codewithsufi-cmd/LeetCode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Hash Table
@@ -169,4 +170,8 @@
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/codewithsufi-cmd/LeetCode/tree/master/0724-find-pivot-index) |
+## Design
+|  |
+| ------- |
+| [0707-design-linked-list](https://github.com/codewithsufi-cmd/LeetCode/tree/master/0707-design-linked-list) |
 <!---LeetCode Topics End-->
