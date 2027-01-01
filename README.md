@@ -21,6 +21,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/codewithsufi-cmd/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/codewithsufi-cmd/LeetCode/tree/master/1089-duplicate-zeros) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/codewithsufi-cmd/LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/codewithsufi-cmd/LeetCode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1672-richest-customer-wealth](https://github.com/codewithsufi-cmd/LeetCode/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/codewithsufi-cmd/LeetCode/tree/master/1929-concatenation-of-array) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/codewithsufi-cmd/LeetCode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
@@ -48,6 +49,7 @@
 | [0876-middle-of-the-linked-list](https://github.com/codewithsufi-cmd/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/codewithsufi-cmd/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/codewithsufi-cmd/LeetCode/tree/master/1089-duplicate-zeros) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/codewithsufi-cmd/LeetCode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/codewithsufi-cmd/LeetCode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/codewithsufi-cmd/LeetCode/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/codewithsufi-cmd/LeetCode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
@@ -59,6 +61,7 @@
 | [0088-merge-sorted-array](https://github.com/codewithsufi-cmd/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/codewithsufi-cmd/LeetCode/tree/master/0217-contains-duplicate) |
 | [0977-squares-of-a-sorted-array](https://github.com/codewithsufi-cmd/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/codewithsufi-cmd/LeetCode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/codewithsufi-cmd/LeetCode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## String
 |  |
@@ -93,6 +96,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/codewithsufi-cmd/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/codewithsufi-cmd/LeetCode/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/codewithsufi-cmd/LeetCode/tree/master/0217-contains-duplicate) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/codewithsufi-cmd/LeetCode/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Quicksort
 |  |
 | ------- |
@@ -106,6 +110,7 @@
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/codewithsufi-cmd/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](https://github.com/codewithsufi-cmd/LeetCode/tree/master/0287-find-the-duplicate-number) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/codewithsufi-cmd/LeetCode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/codewithsufi-cmd/LeetCode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Math
 |  |
