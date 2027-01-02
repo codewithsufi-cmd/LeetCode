@@ -71,6 +71,7 @@
 | [0344-reverse-string](https://github.com/codewithsufi-cmd/LeetCode/tree/master/0344-reverse-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/codewithsufi-cmd/LeetCode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0680-valid-palindrome-ii](https://github.com/codewithsufi-cmd/LeetCode/tree/master/0680-valid-palindrome-ii) |
+| [1796-second-largest-digit-in-a-string](https://github.com/codewithsufi-cmd/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/codewithsufi-cmd/LeetCode/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 ## Greedy
 |  |
@@ -97,6 +98,7 @@
 | [0202-happy-number](https://github.com/codewithsufi-cmd/LeetCode/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/codewithsufi-cmd/LeetCode/tree/master/0217-contains-duplicate) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/codewithsufi-cmd/LeetCode/tree/master/1346-check-if-n-and-its-double-exist) |
+| [1796-second-largest-digit-in-a-string](https://github.com/codewithsufi-cmd/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 ## Quicksort
 |  |
 | ------- |
